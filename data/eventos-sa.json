@@ -1,59 +1,107 @@
 {
   "source": "https://www.sa.playblackdesert.com/pt-BR/News/Notice?boardType=3",
-  "updatedAt": "2026-12-11T03:58:27+00:00",
+  "updatedAt": "2026-12-17T16:59:14+00:00",
   "events": [
     {
-      "title": "Assista ao vivo ao Banquete de Calpheon! Drops especiais da Twitch",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9000&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/k1src10rqqj7z7zy20261209204152040.400x225.jpg",
-      "status": "encerrado",
-      "daysRemaining": 0,
-      "permanent": false
-    },
-    {
-      "title": "Semana do Campo de Batalha Vermelho: Tudo o que precisamos é você",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8998&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/k1src10rqqj7z7zy20261209204152040.400x225.jpg",
-      "status": "encerrado",
-      "daysRemaining": 0,
-      "permanent": false
-    },
-    {
-      "title": "Passe Especial Diário: Visuais Especiais de Volta!",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8997&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/k1src10rqqj7z7zy20261209204152040.400x225.jpg",
-      "status": "encerrado",
-      "daysRemaining": 0,
-      "permanent": false
-    },
-    {
-      "title": "Reúnam-se para o Banquete de Calpheon 2026! 2",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9002&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "title": "[Despertar de Agent] Provação do Ceifador",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9059&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
-      "daysRemaining": 2,
+      "daysRemaining": 0,
+      "permanent": false
+    },
+    {
+      "title": "TURBINE! Hot Time do Banquete de Calpheon",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9047&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": 0,
+      "permanent": false
+    },
+    {
+      "title": "[Novos/Retornando] Recompensas de Boas-Vindas",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9046&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": 0,
+      "permanent": false
+    },
+    {
+      "title": "[Despertar de Agent] Twitch Drops Diários 1",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9053&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/drmoyl9m5euxsvd420261216220624679.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": 16,
+      "permanent": false
+    },
+    {
+      "title": "[Despertar do Agent] Chance de Obter a Mobília Foice Espectral 1",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9052&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/rwnps0gwif02pxii20261216215145585.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": 29,
+      "permanent": false
+    },
+    {
+      "title": "Espírito Natalino em Velia! 1",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9051&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/5pmnrndhu901e3qq20261216213311871.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": 15,
+      "permanent": false
+    },
+    {
+      "title": "[Novos/Retornando] Sua Chance Chegou! Entre para uma Guilda e Ganhe Presentes 1",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9049&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/mmho4qsn3c4fj5cu20261216210704347.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": 35,
+      "permanent": false
+    },
+    {
+      "title": "[Presente do Banquete de Calpheon] Crepúsculo do Fim 1",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9048&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/ftvorkrqosd4v8fe20261216203949664.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": 219,
+      "permanent": false
+    },
+    {
+      "title": "[Promoção de Inverno] Ofertas de Pacotes e Kits 0",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9023&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/11/pic0q6ausc0nq2om20261211163801208.400x225.png",
+      "status": "andamento",
+      "daysRemaining": 36,
       "permanent": false
     },
     {
       "title": "Disponível o Ano Todo! Benefícios Especiais de Evento Permanente 9",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=6489&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
     },
     {
-      "title": "Rastro de Gannicus 6",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8971&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/03/p3ay7kjjo8piqvo520261203225153074.400x225.jpg",
+      "title": "Gratidão em Dobro & Recompensas de Login 2",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9031&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/12/caos76yxaep23szn20261212060714656.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
     },
     {
-      "title": "Deixe o Ano Velho para Trás! 1",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8956&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/02/46vglqi6ik97383i20261202222742232.400x225.png",
+      "title": "Semana do Campo de Batalha Vermelho: Tudo o que precisamos é você 1",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8998&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/3rimv95cwhsgqwxk20261209203056663.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
+    },
+    {
+      "title": "Passe Especial Diário: Visuais Especiais de Volta! 2",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8997&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/0mrc2n1wiuow9d5g20261209202633392.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -75,14 +123,6 @@
       "permanent": true
     },
     {
-      "title": "[Novatos/Retornando] Presentes de Boas-vindas! 8",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8888&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/11/18/80ou9w5aaipbr7mu20261118232559913.400x225.jpg",
-      "status": "andamento",
-      "daysRemaining": null,
-      "permanent": true
-    },
-    {
       "title": "Passe de Temporada HYPERBOOST Permanente 16",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8356&countryType=pt-BR",
       "image": "https://s1.pearlcdn.com/SA/Upload/thumbnail/2026/DT7CXOXRJQ92Z7OU20260729231207841.400x225.jpg",
@@ -93,7 +133,7 @@
     {
       "title": "Evolua um Personagem de Temporada com o Passe de Temporada de Crescimento Acelerado Permanente 11",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=7237&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -101,7 +141,7 @@
     {
       "title": "Aprimore a Arma Principal Soberana! (Última atualização: 27/11/2025 06:00 UTC-3) Permanente 13",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=6463&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -109,7 +149,7 @@
     {
       "title": "10 Bilhões de Moedas de Prata para Novos Aventureiros! Permanente 10",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=6421&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -117,7 +157,7 @@
     {
       "title": "O roubo de Selos dos 10 anos da Deadeye! Permanente 9",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=5667&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -125,7 +165,7 @@
     {
       "title": "Comece a Aventura dos Seus Sonhos! Permanente 15",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=5644&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -133,7 +173,7 @@
     {
       "title": "Mais um Cupom de Temporada! Permanente 9",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=5637&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -141,7 +181,7 @@
     {
       "title": "Experimente os Twitch Drops reformulados todos os dias! (Última atualização: 23/1/2026 20:00 UTC-3) Permanente 6",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=4759&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -149,47 +189,7 @@
     {
       "title": "Cupom de Temporada? Mais um! Permanente 5",
       "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=4840&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
-      "status": "andamento",
-      "daysRemaining": null,
-      "permanent": true
-    },
-    {
-      "title": "Mais um Cupom de Personagem de Temporada! Permanente 6",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=4600&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
-      "status": "andamento",
-      "daysRemaining": null,
-      "permanent": true
-    },
-    {
-      "title": "visual nos Drops da Twitch! (Última Atualização: 31/10/2025 14:50 (UTC-3)) Permanente 3",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=3504&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
-      "status": "andamento",
-      "daysRemaining": null,
-      "permanent": true
-    },
-    {
-      "title": "[PEN (V) Blackstar] PEN (V) + TET (IV) Arma Blackstar Permanente 7",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=3989&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
-      "status": "andamento",
-      "daysRemaining": null,
-      "permanent": true
-    },
-    {
-      "title": "[Corcel Lendário] Um Sonho Realizado! ★ Permanente 5",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=3988&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
-      "status": "andamento",
-      "daysRemaining": null,
-      "permanent": true
-    },
-    {
-      "title": "Passe de temporada e graduação simplificados! Permanente 2",
-      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=3583&countryType=pt-BR",
-      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/16/3i5lbqb7kbiyy7u420261216231415343.400x225.jpg",
       "status": "andamento",
       "daysRemaining": null,
       "permanent": true
@@ -513,6 +513,86 @@
       "status": "encerrado",
       "daysRemaining": null,
       "permanent": false
+    },
+    {
+      "title": "Assista ao vivo ao Banquete de Calpheon! Drops especiais da Twitch",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9000&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/k1src10rqqj7z7zy20261209204152040.400x225.jpg",
+      "status": "encerrado",
+      "daysRemaining": 0,
+      "permanent": false
+    },
+    {
+      "title": "Reúnam-se para o Banquete de Calpheon 2026! 2",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=9002&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": 2,
+      "permanent": false
+    },
+    {
+      "title": "Rastro de Gannicus 6",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8971&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/03/p3ay7kjjo8piqvo520261203225153074.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
+    },
+    {
+      "title": "Deixe o Ano Velho para Trás! 1",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8956&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/02/46vglqi6ik97383i20261202222742232.400x225.png",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
+    },
+    {
+      "title": "[Novatos/Retornando] Presentes de Boas-vindas! 8",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=8888&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/11/18/80ou9w5aaipbr7mu20261118232559913.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
+    },
+    {
+      "title": "Mais um Cupom de Personagem de Temporada! Permanente 6",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=4600&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
+    },
+    {
+      "title": "visual nos Drops da Twitch! (Última Atualização: 31/10/2025 14:50 (UTC-3)) Permanente 3",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=3504&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
+    },
+    {
+      "title": "[PEN (V) Blackstar] PEN (V) + TET (IV) Arma Blackstar Permanente 7",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=3989&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
+    },
+    {
+      "title": "[Corcel Lendário] Um Sonho Realizado! ★ Permanente 5",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=3988&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
+    },
+    {
+      "title": "Passe de temporada e graduação simplificados! Permanente 2",
+      "url": "https://www.sa.playblackdesert.com/News/Notice/Detail?groupContentNo=3583&countryType=pt-BR",
+      "image": "https://static.pearlcdn.com/files/portal/bdo_sa/thumbnail/2026/12/09/bvlpkq3tmugfewfl20261209210757936.400x225.jpg",
+      "status": "andamento",
+      "daysRemaining": null,
+      "permanent": true
     },
     {
       "title": "[Arena Solare] Final da Temporada!",
